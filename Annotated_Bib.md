@@ -37,3 +37,15 @@ Information dissemination algorithm that chooses the optimal vehicles to receive
 **Multi-radio heterogeneous networks: Architectures and performance**
 
 A little vague, but addresses the amount of coordination between LTE and Wi-Fi. The most interesting things are the metrics mentioned such as on-time throughput which can be used to assess the capability of the system to support delay sensitive traffic.
+
+**WEBee: Physical-Layer Cross-Technology Communication via Emulation**
+
+Very interesting way to use both WiFi and Zigbee at the same time. Zigbee frames emulated with WiFi by cleverly crafting WiFi packet payloads. It is even possible to do parallel communication. No need to modify hardware.
+
+**Bluetooth low energy performance and robustness analysis for inter-vehicular communications**
+
+Good data on how different mobility scenarios affect number of packets sent, delivery ratio, and latency. Also a proof of concept for a simple multi-hope scenario over bluetooth by switching from central to peripheral mode. Also analyzed the effect of constant traffic on WiFi channels 1, 6, and 11 on BT round trip time.
+
+**A negotiation-based networking methodology to enable cooperation across heterogeneous co-located networks**
+
+Structuring a network based on high level goals. The 'incentive-based networking' introduced is interesting because it is very similar to QoS or service requests that we have been considering. Different methods covered to help with certain incentives. Relevant research directions at end.
