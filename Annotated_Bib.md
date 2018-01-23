@@ -49,3 +49,39 @@ Good data on how different mobility scenarios affect number of packets sent, del
 **A negotiation-based networking methodology to enable cooperation across heterogeneous co-located networks**
 
 Structuring a network based on high level goals. The 'incentive-based networking' introduced is interesting because it is very similar to QoS or service requests that we have been considering. Different methods covered to help with certain incentives. Relevant research directions at end.
+
+**Freebee: Cross-technology communication via free side-channel**
+
+Send data between WiFi, BT, and ZigBee by encoding data into beacon frame timing. The bitrate is very low (up to 100s of bps), but could be good enough to send crucial information. APs already send beacon frames, so this is a great way to piggyback some extra information to other radio types without special hardware.
+
+**Mobile ad hoc networking: milestRouting and channel assignment in multi-channel multi-hop wireless networks with single network interfaceones, challenges, and new research directions**
+
+Briefly discusses the history of MANETs and how it splintered into different, more pragmatic, research directions. OppNets and HetNets (and to some extent VANETs) are the most comparable presented and have research directions included. Some good looking refs as well.
+
+**On the performance of heterogeneous MANETs**
+
+Some good discussion about how best to integrate multiple radios into the network stack (they settle on a new network layer). Implementation details are interesting and their real-life results look good. Also includes some possibly useful algorithms, but simulations seem to lack realistic assumptions.
+
+**Routing and channel assignment in multi-channel multi-hop wireless networks with single network interface**
+
+Couldn't find much useful here because the assumptions are quite different. The weighted load metric for channel usage is interesting though.
+
+**Multi-RAT mobile node architecture for efficient handover using software defined network**
+
+Title is misleading. Includes some good refs for different handover methods.
+
+**SoftNet: A software defined decentralized mobile network architecture toward 5G**
+
+Not very useful. Includes some info on SDN software that may be worth looking into.
+
+**Qos-aware energy-efficient joint radio resource management in multi-rat heterogeneous networks**
+
+Includes some promising refs concerning various aspects of HetNets including QoS and energy efficiency. Aims for energy savings by being able to turn a RAT off. Otherwise, very focused on infrastructure with LTE.
+
+**Intelligent access network selection in converged multi-radio heterogeneous networks**
+
+Some good refs and keywords in this article. Also includes a good section on information/metrics that could be used for making decisions such as vertical handoffs (between RATs).
+
+**Modeling Multi-Radio Coordination and Integration in Converged Heterogeneous Networks**
+
+Same authors as above. Good information on policies and handoff decision points. Focused on LTE-WiFi handoffs. Data rate estimation algorithm.
