@@ -7,7 +7,7 @@ Software for development:
 * pip (apt)
 * libbluetooth-dev (pip)
 * pybluez (pip)
-* twisted (pip)
+* python-twisted (apt) //older version of twisted to work with pyopenssl on raspberry pi
 * crochet (pip)
 * networkx (pip)
 
