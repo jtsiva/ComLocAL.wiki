@@ -85,3 +85,19 @@ Some good refs and keywords in this article. Also includes a good section on inf
 **Modeling Multi-Radio Coordination and Integration in Converged Heterogeneous Networks**
 
 Same authors as above. Good information on policies and handoff decision points. Focused on LTE-WiFi handoffs. Data rate estimation algorithm.
+
+**Energy Neutral Internet of Drones**
+
+Article about drones that are used for patrolling for unwanted amateur drones and the use of wireless charging stations that harvest energy from the environment to support constant surveillance. Includes interesting points on networks, energy efficient protocols, and offloading computation.
+
+**Mobility and network selection in heterogeneous wireless networks: user approach and implementation**
+
+A layer 2.5 solution that schedules communication between multi-RATs. Addresses the effect of mobility on communication but is restricted to a single hop. A lot of interesting references that need to be followed up.
+
+**Online packet dispatching for delay optimal concurrent transmissions in heterogeneous multi-RAT networks**
+
+Addresses problems and solutions with concurrent streaming across Multi-RATs. Queuing theory used in analysis. Brought up some good questions for simulation/analysis: what is the connection behavior? What is the transmitting and receiving behavior? How might these be modeled? 
+
+**An Analysis of the Network Selection Problem for Heterogeneous Environments with User-Operator Joint Satisfaction and Multi-RAT Transmission**
+
+First article I've found on what appears to be the general problem called the Network Selection Problem. The paper addresses both user and operator satisfaction which echoes another article in which it was mentioned that individual preference should not deteriorate overall network performance. Mentioned game theory and mulit-objective optimization as approaches. Good references as well.
