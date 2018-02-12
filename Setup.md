@@ -7,6 +7,9 @@ Software for development:
 * pip (apt)
 * libbluetooth-dev (pip)
 * pybluez (pip)
+* python-twisted (apt) //older version of twisted to work with pyopenssl on raspberry pi
+* crochet (pip)
+* networkx (pip)
 
 For multithreaded profiling:
 * yappi (pip) (usage example: https://gist.github.com/krivonogov/dfe5f164c2aa2796fa212ef4258c2ff1)
