@@ -1,3 +1,11 @@
+**2/16/18**
+
+Perspective Broker implementation has been completed up through the interface. Writing unit tests for everything. I realized (with the help of coverage.py) that I'm missing a chunk of the Com module so I need to fix that.
+
+Meeting with SBFD was enlightening because it appears that the first use case for ComLocAL is multi-hop video/image streaming.
+
+Picking up another project that will, hopefully, fit in nicely with the rest of this work.
+
 **2/12/18**
 
 It turns out that UDP communication internally is unreliable, and after looking at my code, I realized that I was trying to force my protocol based on UDP to behave like all of the examples based on TCP. I have now start re-implementing things with Perspective Broker over TCP. This allows remote procedure calls very smoothly. After re-implementing RadioManager, WiFiManager, and starting on the Com module, I have reduced the amount of code needed as well as the complexity of it. To help make sure all the pieces are working as they should, I have also started unit testing with trial. Yes, this is all taking much longer than I thought it would, but at least I'm more confident about this approach.
