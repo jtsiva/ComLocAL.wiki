@@ -54,7 +54,7 @@ Structuring a network based on high level goals. The 'incentive-based networking
 
 Send data between WiFi, BT, and ZigBee by encoding data into beacon frame timing. The bitrate is very low (up to 100s of bps), but could be good enough to send crucial information. APs already send beacon frames, so this is a great way to piggyback some extra information to other radio types without special hardware.
 
-**Mobile ad hoc networking: milestRouting and channel assignment in multi-channel multi-hop wireless networks with single network interfaceones, challenges, and new research directions**
+**Mobile ad hoc networking: Routing and channel assignment in multi-channel multi-hop wireless networks with single network interface milestones, challenges, and new research directions**
 
 Briefly discusses the history of MANETs and how it splintered into different, more pragmatic, research directions. OppNets and HetNets (and to some extent VANETs) are the most comparable presented and have research directions included. Some good looking refs as well.
 
