@@ -101,3 +101,39 @@ Addresses problems and solutions with concurrent streaming across Multi-RATs. Qu
 **An Analysis of the Network Selection Problem for Heterogeneous Environments with User-Operator Joint Satisfaction and Multi-RAT Transmission**
 
 First article I've found on what appears to be the general problem called the Network Selection Problem. The paper addresses both user and operator satisfaction which echoes another article in which it was mentioned that individual preference should not deteriorate overall network performance. Mentioned game theory and mulit-objective optimization as approaches. Good references as well.
+
+**A QoE-based APP layer scheduling scheme for scalable video transmissions over multi-RAT systems**
+
+Interesting app layer scalable video coding format which allows for coding of bitstreams with spatial, temporal, and quality scalabilities. Also uses redundant transmission to ensure a certain number of packets arrive (which seems pretty inefficient). Focused on load balancing data streams between WiFi-LTE based on feedback. Uses RTCP receiver reports for network statistics/feedback.
+
+**Internet of things in industries: A survey**
+
+Fairly brief survey about IoT applications in industry. Proposes a 4-layer architecture: sensor, networking, service, and interface. Mentions that an event-driven structure is natural for IoT and that 'UUIDs are critical for successful services deployment in a huge network'. Some refs for protocols and architectures.
+
+**Networked control systems: The communication basics and control methodologies**
+
+A great view of the role of communication in control theory. Most importantly, communication creates delays which need to be factored in to the control system especially for safety critical systems. This is important to take into account for centralized control systems. Great starting point for refs.
+
+**Anticipatory buffer control and quality selection for wireless video streaming**
+
+Based on segmented video protocols (requesting segments of a video at a time), describes a scheme in which future data rates/traffic can be predicted to fill the local buffer as efficiently as possible. However, if connection quality can be predicted (through GPS and movement perhaps) then this could be a reasonable way to maintain a video feed in a mobile network.
+
+**Energy efficiency in wireless sensor networks: A top-down survey**
+
+This is a great overview of energy efficient protocols (at both the transport and application layers) and methods. Some discussion of energy efficient routing. A great starting place for refs.
+
+**Cognitive machine-to-machine communications for Internet-of-Things: A protocol stack perspective**
+
+Primarily used to propose a new cognitive radio based network stack. Energy efficiency and reliability in capillary networks is talked about briefly with a few references. For network stack: IETF RPL and IETF 6LoWPAN.
+
+**A survey on application layer protocols for the internet of things**
+
+A fantastic qualitative overview of different application layer protocols that could be suitable for (or are currently used in) the internet of things. They highlight CoAP, MQTT, XMPP, AMQP, and Websockets. To help with communication overhead, some of these provide a mechanism to scale the transmission reliability. Great place to look for refs as well.
+
+**A survey of energy-efficient wireless communications**
+
+Includes a fair bit of good information and refs for energy analysis of communication (things like joules-per-bit). Also addresses some energy efficiency issues across the network stack.
+
+**A survey on energy-efficient routing techniques with QoS assurances for wireless multimedia sensor networks**
+
+Wireless multimedia sensor networks could easily encompass UAVs with cameras if mobility is considered (noted as an open issue at the end). Mostly about different protocols and their suitability to different use cases (hard/soft RT constraints, high bandwidth, etc.). Included are some well-defined metrics and a nice comparison table.
