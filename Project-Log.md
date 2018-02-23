@@ -1,3 +1,9 @@
+**2/23/18**
+
+Still some crazy awful lag in communication. It should not take minutes to send 1000 packets back and forth. Created an issue to track...
+
+Going to stop playing with Crochet because it looks like I won't need that for the foreseeable future. Instead, I'm aiming at a multihop video streaming application to demo that will not rely on Dronology code.
+
 **2/16/18**
 
 Perspective Broker implementation has been completed up through the interface. Writing unit tests for everything. I realized (with the help of coverage.py) that I'm missing a chunk of the Com module so I need to fix that.
